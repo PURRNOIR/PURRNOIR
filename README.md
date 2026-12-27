@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ˋ°•*⁀➷ ᴄuddlᴇs ᴀrᴇ ᴀlwᴀys wᴇlᴄᴏmᴇ ɪɴ pᴏɴy ᴛᴏwɴ, ᴀlᴛʜᴏugʜ ɪғ ɪm ɴᴏᴛ ᴛᴀlkɪɴg muᴄʜ ɪᴛs bᴇᴄᴀusᴇ ɪm ᴀɴᴛɪ-sᴏᴄɪᴀl ᴀɴd ɪ ᴄᴀɴɴᴏᴛ ᴇxprᴇss mysᴇlғ ᴛʜᴀᴛ ᴇᴀsɪly!! ˋ°•*⁀➷
 
-╭──╯ plᴇᴀsᴇ Dᴏ ɴᴏᴛ ᴄᴏpy ᴏr ᴛᴀkᴇ ɪɴspᴏ ɪɴ ᴀɴy ᴏғ my skɪɴs ᴏr ᴇvᴇɴ my ғrɪᴇɴds' skɪɴs! ᴀsk mᴇ ɪғ yᴏu wᴀɴᴛ ᴀ ᴄᴏlᴏr ᴄᴏdᴇ ╰──╮
+╭──╯ plᴇᴀsᴇ Dᴏ ɴᴏᴛ ᴄᴏpy ᴏr ᴛᴀkᴇ ɪɴspᴏ ɪɴ ᴀɴy ᴏғ my skɪɴs ᴏr ᴇvᴇɴ my ғrɪᴇɴds' skɪɴs!(uɴlᴇss ᴛʜᴇy ᴀllᴏw yᴏu ᴛᴏ) ᴀsk mᴇ ɪғ yᴏu wᴀɴᴛ ᴀ ᴄᴏlᴏr ᴄᴏdᴇ ╰──╮
 
 —— plᴇᴀsᴇ, Dɴɪ ɪғ yᴏu ᴀrᴇ ᴀ d'rk/pr'sʜɪppᴇr, rᴀᴄɪsᴛ, ʜᴏmᴏpʜᴏbɪᴄ, ᴏr ᴀɴyᴛʜɪɴg wᴏrsᴇ ᴛʜᴀɴ ᴛʜᴀᴛ, ᴛʜᴀɴk yᴏu! (•̀ᴗ•̀๑——
 
